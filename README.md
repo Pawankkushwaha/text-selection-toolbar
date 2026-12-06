@@ -26,7 +26,7 @@ I am Pawan Kushwaha, a final-year B.Tech student at NIT Allahabad and a content 
 |---|---|
 | My portfolio | https://pawankushwaha.com/portfolio/ |
 | My blog | https://pawankushwaha.com |
-| Other projects on my GitHub | [Popular Recently for YouTube](https://github.com/Pawankkushwaha/Popular-Recently-for-YouTube), [YouTube Goal Tracker](https://github.com/Pawankkushwaha/yt-goal-trackerr), [Claude Editing System for Premiere Pro](https://github.com/Pawankkushwaha/claude-premiere-editing-system) |
+| Other projects on my GitHub | [Outlier Hunter for YouTube](https://github.com/Pawankkushwaha/Popular-Recently-for-YouTube), [YouTube Goal Tracker](https://github.com/Pawankkushwaha/yt-goal-trackerr), [Claude Editing System for Premiere Pro](https://github.com/Pawankkushwaha/claude-premiere-editing-system) |
 | YouTube | https://www.youtube.com/@pawan.kkushwaha |
 
 ## What it looks like
